@@ -1,0 +1,21 @@
+{
+  "name": "sapos-store-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch index.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js",
+    "migrate": "node migrate.js",
+    "seed": "node seed.js",
+    "provision-admin": "node provision-admin.js"
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "express-session": "^1.19.0",
+    "sharp": "^0.35.5"
+  }
+}
